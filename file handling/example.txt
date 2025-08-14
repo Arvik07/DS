@@ -1,0 +1,5 @@
+Hi , My name is Krishna Srivastava
+I am a collage Student of NIT Hamirpur
+I'm 21 years old
+ this is appended line using r+ mode
+this is appended line using r+ mode
